@@ -1,0 +1,22 @@
+{
+  "name": "goodcheck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI test assistant for nonprofit websites",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "goodcheck": "src/cli.js"
+  },
+  "scripts": {
+    "demo": "node demo/server.js",
+    "check": "node src/cli.js",
+    "test": "node --test test/*.test.js",
+    "evaluate": "node scripts/evaluate.js"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}
